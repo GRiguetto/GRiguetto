@@ -58,9 +58,9 @@ Aplicação web feita para pessoas com deficiência visual parcial ou total afin
 <details>
 <summary><img src="assets/projeto-5.svg" alt="AR Ecológico, 2026" width="100%"></summary>
 
-ERP web com arquitetura multipágina.
+Gerenciador de cadastros com arquitetura multipágina.
 
-`Spring Boot` `Bootstrap`
+`Spring Boot` `Java` `HTML` `CSS` `JavaScript`
 
 </details>
 
