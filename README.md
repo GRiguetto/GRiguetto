@@ -28,14 +28,14 @@ Um projeto web feito de fã para fã de cinema. Usando a API do The Movie Databa
 
 </details>
 
-<!-- <details>
-<summary><img src="assets/projeto-2.svg" alt="Controle de Plantões, 2026" width="100%"></summary>
+<details>
+<summary><img src="assets/projeto-2.svg" alt="Mini Arcade, 2026" width="100%"></summary>
 
-Gestão de plantões de servidores com três visões (funcionário, gerente e administrador), controle de acesso por perfil, dashboards e relatórios.
+página web com alguns jogos clássicos.
 
-`PHP` `MySQL` `JavaScript`
+`HTML` `CSS` `JavaScript`
 
-</details> -->
+</details>
 
 <!-- <details>
 <summary><img src="assets/projeto-3.svg" alt="Movimentação de Servidores, 2026" width="100%"></summary>
