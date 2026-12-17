@@ -30,9 +30,9 @@ PAISAGENS = [
 # Os cinco projetos (as faixas). "status" é opcional: deixe "" se não houver.
 PROJETOS = [
     {"titulo": "ROOM 237", "ano": "2026", "status": ""},
-    {"titulo": "Controle de Plantões", "ano": "2026", "status": ""},
+    {"titulo": "Mini Arcade", "ano": "2026", "status": ""},
     {"titulo": "Movimentação de Servidores", "ano": "2026", "status": ""},
-    {"titulo": "Afinador de Violão Acessível", "ano": "2026", "status": "em andamento"},
+    {"titulo": "Afinador Wonder Chord", "ano": "2026", "status": "em andamento"},
     {"titulo": "AR Ecológico", "ano": "2026", "status": ""},
 ]
 
